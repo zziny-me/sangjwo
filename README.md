@@ -21,3 +21,13 @@
 - 대표 주소: https://sangjwo.zziny.me/ (도메인 연결 후 공개)
 - 검색용 메타 정보, WebApplication 및 FAQ 구조화 데이터, OG 공유 이미지, 파비콘, robots.txt·sitemap.xml 포함
 - Vercel이나 GitHub Pages 등으로 정적 배포한 뒤 위 주소를 연결하고 Google Search Console·네이버 서치어드바이저에 사이트맵을 제출하세요.
+
+## 선택적 이용 통계
+
+운영 주소에서만 하단 ‘분석 쿠키 설정’을 표시합니다. 선택은 이 사이트의 localStorage에 `zziny.analytics.v1`로 보관합니다. 허용한 경우에만 별도 문서에서 GA4를 불러옵니다. 거절 시 문서를 제거하고 상줘 전용 분석 쿠키를 삭제합니다.
+
+- `page_view`는 페이지당 한 번, `theme_select`는 테마 버튼 클릭 시 고정된 `theme_id`만, `award_start`는 만들기 버튼 클릭 시 기록합니다.
+- `png_download`는 PNG 생성 후 다운로드를 요청한 시점을 뜻합니다. 기기에 저장이 완료됐는지는 알 수 없습니다.
+- `share_success`는 Web Share API가 성공으로 반환된 경우입니다. 수신 여부는 알 수 없습니다. 취소는 집계하지 않고 다운로드로 대체되면 다운로드만 기록합니다.
+
+GA4 스트림의 향상된 측정은 꺼 둡니다. 새 이벤트를 추가할 때 상장 내용, 파일명, 이미지, URL 쿼리가 분석 요청에 포함되지 않는지 확인합니다.
